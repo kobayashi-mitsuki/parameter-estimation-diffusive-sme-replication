@@ -2,11 +2,15 @@
 
 ## Numerical data and code for Section V
 
+[![Zenodo DOI for v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25623149.svg)](https://doi.org/10.5281/zenodo.25623149)
+
 Mitsuki Kobayashi and Shohei Nakajima · [arXiv:2609.10291](https://arxiv.org/abs/2609.10291)
 
 This archive contains the simulation code, the retained estimates and covariance matrices, the reference covariance and grid check, the plotting scripts, and the six PDF panels and two table fragments used in the paper. It contains simulated data only. The experiment uses a known initial state and independent trajectories on a fixed time interval. The three sample sizes are nested within each replication, and the three sampling grids use the same fine paths.
 
 ## Citation
+
+Mitsuki Kobayashi and Shohei Nakajima (2026). *Code and data for Parameter Estimation for Diffusive Stochastic Master Equations in Continuously Observed Quantum Systems* (v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25623149](https://doi.org/10.5281/zenodo.25623149)
 
 Please cite the specific release you used together with the [paper](https://arxiv.org/abs/2609.10291). The file [CITATION.cff](CITATION.cff) gives the authors and title for this software and its data.
 
@@ -65,5 +69,3 @@ Copyright © 2026 Mitsuki Kobayashi and Shohei Nakajima.
 - The original software and workflow files are distributed under the [MIT License](LICENSE).
 - The data in [code/results](code/results/), [figures](figures/), [tables](tables/) and documentation are licensed under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt). Please credit both authors, link to the [license](https://creativecommons.org/licenses/by/4.0/) and identify any changes.
 - Third-party packages retain their own licenses. They are installed separately.
-
-Please cite the version used in your work and the paper linked above.
