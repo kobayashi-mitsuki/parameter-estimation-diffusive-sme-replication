@@ -1,0 +1,5 @@
+quantity,value
+python_implementation,CPython
+python_version,3.13.5
+numpy_version,2.3.5
+matplotlib_version,3.10.8

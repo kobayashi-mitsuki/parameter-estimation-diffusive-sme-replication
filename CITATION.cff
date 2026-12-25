@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this software and the accompanying paper if you use the code or numerical results."
+type: software
+title: "Code and data for Parameter Estimation for Diffusive Stochastic Master Equations in Continuously Observed Quantum Systems"
+authors:
+  - family-names: Kobayashi
+    given-names: Mitsuki
+    orcid: "https://orcid.org/0000-0003-0083-3187"
+    affiliation: "Seikei University"
+  - family-names: Nakajima
+    given-names: Shohei
+    orcid: "https://orcid.org/0000-0002-0407-7625"
+    affiliation: "Tokyo University of Science"
+abstract: >-
+  Python code, archived Monte Carlo estimates, covariance estimates,
+  numerical checks, figures and tables for the continuously monitored
+  qubit example in Section V of arXiv:2609.10291. The software is licensed
+  under MIT. The data, figures, tables and documentation are licensed
+  under CC BY 4.0.
+keywords:
+  - continuous quantum measurement
+  - stochastic master equations
+  - parameter estimation
+  - Monte Carlo simulation
+repository-code: "https://github.com/kobayashi-mitsuki/parameter-estimation-diffusive-sme-replication"
+license: MIT
+version: "1.0.0"

@@ -1,0 +1,9 @@
+quantity,value
+paths,25000
+seed,20260817
+coarse_dt,0.001
+fine_dt,0.0001
+abs_change_V11,0.00281
+abs_change_V12,0.000886
+abs_change_V22,0.000318
+max_relative_change,0.00167

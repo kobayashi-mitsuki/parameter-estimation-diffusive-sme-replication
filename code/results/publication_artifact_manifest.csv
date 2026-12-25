@@ -1,0 +1,9 @@
+path,git_blob_sha
+../figures/discrete_mesh_hist_alpha.pdf,7aede03bd9e86a3c1aed4af5bdd1dfbc81fee61a
+../figures/discrete_mesh_hist_beta.pdf,ee2e03000936c7af66091882abf81b14a639eb9d
+../figures/discrete_mesh_qq_alpha.pdf,a54c443c51d642bb490d143f428befdcf8ed2e1e
+../figures/discrete_mesh_qq_beta.pdf,77a90307f409c5f2ea9dc6106db7a339e48880a9
+../figures/discrete_mesh_scatter_joint.pdf,247b4ba5754da40c7ade76e8afd659e16a7a74ec
+../figures/discrete_mesh_qq_chi2_joint.pdf,3cc41ffe48b4ace6c55c87e864a99337500bb2e4
+../tables/discrete_mesh_consistency_alpha.tex,3d742c4b6d92abcccad4e25d5ff4667f87cda612
+../tables/discrete_mesh_consistency_beta.tex,b998301134c24d9851f504f444b5b4363ebc4712
